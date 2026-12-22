@@ -1,0 +1,15 @@
+[project]
+name = "tradepilot"
+version = "2.0.0"
+description = "TradePilot AI market intelligence terminal on Cloudflare Workers"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+  "fastapi",
+  "httpx",
+]
+
+[dependency-groups]
+dev = [
+  "workers-py",
+  "workers-runtime-sdk",
+]

@@ -1,0 +1,6 @@
+# Cloudflare deployment uses pyproject.toml and pywrangler.
+# For local FastAPI development, use Python 3.12+ and install:
+fastapi
+uvicorn[standard]
+httpx
+pydantic
